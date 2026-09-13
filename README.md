@@ -202,8 +202,6 @@ pip install pytest
 pytest tests/ -v
 ```
 
-**Known issue:** the suite reports 42 passing tests but `tests/test_beacon_score.py` defines 98. Fourteen class names are declared twice, so Python discards the first definition of each and 56 tests never execute. A green run currently covers 43% of the tests written.
-
 ---
 
 ## Flags
